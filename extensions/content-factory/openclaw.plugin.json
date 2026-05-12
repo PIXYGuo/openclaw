@@ -1,0 +1,59 @@
+{
+  "id": "content-factory",
+  "activation": {
+    "onStartup": true
+  },
+  "enabledByDefault": true,
+  "name": "Content Factory",
+  "description": "Telegram/OpenClaw command gateway for the local Content Factory project.",
+  "commandAliases": [
+    {
+      "name": "factory",
+      "kind": "runtime-slash"
+    },
+    {
+      "name": "factory_status",
+      "kind": "runtime-slash"
+    },
+    {
+      "name": "factory_cards",
+      "kind": "runtime-slash"
+    },
+    {
+      "name": "factory_pending",
+      "kind": "runtime-slash"
+    },
+    {
+      "name": "factory_health",
+      "kind": "runtime-slash"
+    },
+    {
+      "name": "factory_logs",
+      "kind": "runtime-slash"
+    }
+  ],
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "repoRoot": {
+        "type": "string"
+      },
+      "inputRoot": {
+        "type": "string"
+      },
+      "outputRoot": {
+        "type": "string"
+      },
+      "defaultDomain": {
+        "type": "string"
+      },
+      "defaultProjectId": {
+        "type": "string"
+      },
+      "pythonCommand": {
+        "type": "string"
+      }
+    }
+  }
+}

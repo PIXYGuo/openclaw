@@ -31,6 +31,8 @@ const EXPECTED_BUNDLED_STARTUP_PLUGIN_IDS = [
   "active-memory",
   "bonjour",
   "browser",
+  "canvas",
+  "content-factory",
   "device-pair",
   "diagnostics-otel",
   "diagnostics-prometheus",
@@ -50,6 +52,8 @@ const EXPECTED_BUNDLED_STARTUP_PLUGIN_IDS = [
 const EXPECTED_EMPTY_CONFIG_GATEWAY_STARTUP_PLUGIN_IDS = [
   "acpx",
   "browser",
+  "canvas",
+  "content-factory",
   "device-pair",
   "file-transfer",
   "memory-core",

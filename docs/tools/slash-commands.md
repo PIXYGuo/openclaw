@@ -220,6 +220,7 @@ Docking changes the active session route only. It does not create channel accoun
 
 Bundled plugins can add more slash commands. Current bundled commands in this repo:
 
+- `/factory [operator text]` opens the local Content Factory / 漫剧工厂 mobile dashboard and routes button callbacks through the repo-owned factory gateway. Telegram fallback commands include `/factory_status`, `/factory_cards`, `/factory_pending`, `/factory_health`, and `/factory_logs`.
 - `/dreaming [on|off|status|help]` toggles memory dreaming. See [Dreaming](/concepts/dreaming).
 - `/pair [qr|status|pending|approve|cleanup|notify]` manages device pairing/setup flow. See [Pairing](/channels/pairing).
 - `/phone status|arm <camera|screen|writes|all> [duration]|disarm` temporarily arms high-risk phone node commands.

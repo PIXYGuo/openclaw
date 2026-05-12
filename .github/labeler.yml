@@ -377,6 +377,10 @@
   - changed-files:
       - any-glob-to-any-file:
           - "extensions/codex/**"
+"extensions: content-factory":
+  - changed-files:
+      - any-glob-to-any-file:
+          - "extensions/content-factory/**"
 "extensions: kimi-coding":
   - changed-files:
       - any-glob-to-any-file:
